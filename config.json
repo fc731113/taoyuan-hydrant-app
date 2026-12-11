@@ -1,9 +1,9 @@
 {
   "cityCode": "ty",
   "city": "桃園市",
-  "appName": "桃園水源查詢",
+  "appName": "桃園消防栓查詢",
   "unitName": "桃園市政府消防局",
-  "title": "桃園水源查詢",
+  "title": "桃園消防栓查詢",
   "subtitle": "消防栓極速定位系統",
   "version": "v3.1.0-std",
   "updatedAt": "2026/12/09",

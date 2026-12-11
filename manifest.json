@@ -1,6 +1,8 @@
 {
-  "name": "桃園水源查詢",
-  "short_name": "桃園水源",
+  "id": "./",
+  "scope": "./",
+  "name": "桃園消防栓查詢",
+  "short_name": "桃園消防栓",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0f172a",
